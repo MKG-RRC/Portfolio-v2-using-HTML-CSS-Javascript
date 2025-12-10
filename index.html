@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <h1 class="loading-text">Hello</h1>
+        <div class="loading-bar"></div>
+    </div>
+
+    <!-- Main Content (hidden initially) -->
+    <div id="main-content" class="main-content hidden">
+
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-logo">Mark.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Mark
+                    <span class="hero-highlight">Developer</span>
+                </h1>
+                <p class="hero-subtitle">Full Stack Web Developer • Cybersecurity Enthusiast</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>I'm a Full Stack Web Developer studying at RRC Polytech in Winnipeg. With a background in Biology and years of IT experience, I bring a unique perspective to web development.</p>
+                        <p>I'm passionate about building modern web applications and exploring cybersecurity. Currently preparing for my internship at the College of Physicians and Surgeons of Manitoba.</p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <h3>Frontend</h3>
+                            <p>React, JavaScript, HTML/CSS, Tailwind</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Backend</h3>
+                            <p>Node.js, Ruby on Rails, PHP</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Tools</h3>
+                            <p>Git, Docker, Linux, VS Code</p>
+                        </div>
+                        <div class="skill-card">
+                            <h3>Security</h3>
+                            <p>Penetration Testing, Vulnerability Assessment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-grid">
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">TechLift Store</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>TechLift Store</h3>
+                            <p>E-commerce platform built with Ruby on Rails featuring Stripe payment integration, user authentication, and product management.</p>
+                            <div class="project-tags">
+                                <span>Rails</span>
+                                <span>Stripe</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">Live Demo →</a>
+                                <a href="#" class="project-link">GitHub →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">UniCatalog</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>UniCatalog</h3>
+                            <p>University management system for course catalogs, student enrollment, and academic records management.</p>
+                            <div class="project-tags">
+                                <span>Rails</span>
+                                <span>Bootstrap</span>
+                                <span>MySQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">Live Demo →</a>
+                                <a href="#" class="project-link">GitHub →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">Security Projects</div>
+                        </div>
+                        <div class="project-info">
+                            <h3>Penetration Testing Reports</h3>
+                            <p>Comprehensive security assessments of vulnerable VMs including Kioptrix and Mr. Robot with detailed exploitation documentation.</p>
+                            <div class="project-tags">
+                                <span>Kali Linux</span>
+                                <span>Metasploit</span>
+                                <span>Security</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">View Reports →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="contact-subtitle">Interested in working together? Let's connect!</p>
+                <div class="contact-links">
+                    <a href="mailto:your.email@example.com" class="contact-btn">Email Me</a>
+                    <a href="https://github.com/yourusername" target="_blank" class="contact-btn">GitHub</a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" class="contact-btn">LinkedIn</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2024 Mark. Built with passion and coffee.</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
